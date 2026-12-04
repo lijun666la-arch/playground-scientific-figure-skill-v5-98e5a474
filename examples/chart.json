@@ -1,0 +1,33 @@
+{
+  "case_id": "example-chart",
+  "mode": "chart",
+  "title": "Optical signal over time",
+  "canvas": [
+    900,
+    425
+  ],
+  "width_mm": 165,
+  "font": "Helvetica, sans-serif",
+  "panel": "b",
+  "table": "table.csv",
+  "chart_type": "line",
+  "series_column": "series",
+  "x": {
+    "column": "time",
+    "label": "Time",
+    "unit": "s",
+    "source": {
+      "file": "source.txt",
+      "locator": "L5"
+    }
+  },
+  "y": {
+    "column": "signal",
+    "label": "Signal",
+    "unit": "mV",
+    "source": {
+      "file": "source.txt",
+      "locator": "L5"
+    }
+  }
+}

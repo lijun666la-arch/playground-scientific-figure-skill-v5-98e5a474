@@ -1,0 +1,10 @@
+{
+  "case_id": "example-chart",
+  "mode": "chart",
+  "reviewer": "Synthetic example",
+  "source_first": true,
+  "units": {
+    "x": {"value": "s", "source": {"file": "source.txt", "locator": "L5", "excerpt": "Time is in seconds."}},
+    "y": {"value": "mV", "source": {"file": "source.txt", "locator": "L5", "excerpt": "Signal is in millivolts."}}
+  }
+}

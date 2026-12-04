@@ -1,0 +1,17 @@
+{
+  "case_id": "example-edit",
+  "mode": "edit",
+  "original": "original.svg",
+  "edits": [
+    {
+      "id": "sensor-name",
+      "property": "text",
+      "before": "Sensor",
+      "after": "Detector",
+      "source": {
+        "file": "source.txt",
+        "locator": "L6"
+      }
+    }
+  ]
+}

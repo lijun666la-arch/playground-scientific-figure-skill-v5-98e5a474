@@ -1,0 +1,6 @@
+LOCAL EXAMPLE — fabricated engineering demonstration, unrelated to evaluation cases.
+Inside the optical station, the light source illuminates the reference target.
+The reference target feeds the detector with reflected light.
+The adjustment attenuates the light source.
+Time is in seconds. Signal is in millivolts. Series are Reference and Trial.
+Change the original SVG label from Sensor to Detector. Keep the frame unchanged.

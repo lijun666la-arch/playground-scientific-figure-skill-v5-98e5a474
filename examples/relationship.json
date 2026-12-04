@@ -1,0 +1,115 @@
+{
+  "case_id": "example-relationship",
+  "mode": "relationship",
+  "title": "Optical station signal path",
+  "canvas": [
+    880,
+    440
+  ],
+  "width_mm": 165,
+  "font": "Helvetica, sans-serif",
+  "panel": "a",
+  "legend_at": [
+    650,
+    366
+  ],
+  "groups": [
+    {
+      "id": "station",
+      "label": "Optical station",
+      "x": 40,
+      "y": 75,
+      "w": 800,
+      "h": 186,
+      "source": {
+        "file": "source.txt",
+        "locator": "L2"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "lamp",
+      "label": "Light source",
+      "x": 95,
+      "y": 143,
+      "w": 152,
+      "h": 64,
+      "source": {
+        "file": "source.txt",
+        "locator": "L2"
+      },
+      "group": "station"
+    },
+    {
+      "id": "target",
+      "label": "Reference target",
+      "x": 364,
+      "y": 143,
+      "w": 152,
+      "h": 64,
+      "source": {
+        "file": "source.txt",
+        "locator": "L2"
+      },
+      "group": "station"
+    },
+    {
+      "id": "detector",
+      "label": "Detector",
+      "x": 633,
+      "y": 143,
+      "w": 152,
+      "h": 64,
+      "source": {
+        "file": "source.txt",
+        "locator": "L3"
+      },
+      "group": "station"
+    },
+    {
+      "id": "adjustment",
+      "label": "Adjustment",
+      "x": 95,
+      "y": 318,
+      "w": 152,
+      "h": 64,
+      "source": {
+        "file": "source.txt",
+        "locator": "L4"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "illumination",
+      "from": "lamp",
+      "to": "target",
+      "kind": "flows_to",
+      "source": {
+        "file": "source.txt",
+        "locator": "L2"
+      }
+    },
+    {
+      "id": "reflection",
+      "from": "target",
+      "to": "detector",
+      "kind": "flows_to",
+      "source": {
+        "file": "source.txt",
+        "locator": "L3"
+      }
+    },
+    {
+      "id": "attenuation",
+      "from": "adjustment",
+      "to": "lamp",
+      "kind": "inhibits",
+      "source": {
+        "file": "source.txt",
+        "locator": "L4"
+      }
+    }
+  ]
+}
